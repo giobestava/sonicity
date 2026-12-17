@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
 ])
 
 ```
+=======
+# sonicity
+A community platform connecting music producers locally and globally.
+>>>>>>> 605f40931d7dcc59941d9a5094e9fcede75cfbbb
