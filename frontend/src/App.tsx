@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { checkApiHealth } from "./services/api";
 
@@ -24,11 +23,7 @@ function App() {
       <h1>SONICITY</h1>
       <p>Backend connection test</p>
 
-      {error ? (
-        <p>{error}</p>
-      ) : (
-        <p>{apiMessage}</p>
-      )}
+      {error ? <p>{error}</p> : <p>{apiMessage}</p>}
     </main>
   );
 }
